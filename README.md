@@ -2,19 +2,11 @@
 
 English | [简体中文](./README-zh_CN.md)
 
-### Supported macOS versions
-+ macOS Mojave
-+ macOS Catalina
-+ macOS Big Sur
-+ macOS Monterey
-+ macOS Ventura
+### Tested macOS versions
 + macOS Sonoma
-+ macOS Sequoia
 
 OpenCore: `1.0.1`
 
-If you've upgraded to Sonoma (or later) and have a need for Wi-Fi, please refer to the following
-+ [OpenCore-Legacy-Patcher](https://github.com/dortania/OpenCore-Legacy-Patcher/) (for Mac official NIC)
 + [OpenIntelWireless](https://github.com/OpenIntelWireless/itlwm/) (for the Intel NIC that came with it)
 
 ### BIOS Settings
