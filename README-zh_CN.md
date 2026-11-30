@@ -2,19 +2,11 @@
 
 [English](./README.md) | 简体中文
 
-### 支持的macOS版本
-+ macOS Mojave
-+ macOS Catalina
-+ macOS Big Sur
-+ macOS Monterey
-+ macOS Ventura
-+ macOS Sonoma
-+ macOS Sequoia
+### 测试过的macOS版本
++ macOS Sonoma 14.4.1
 
 OpenCore: `1.0.1`
 
-如果你已升级到 Sonoma（或更高）且有使用 Wi-Fi 的需求，请参考以下资料
-+ [OpenCore-Legacy-Patcher](https://github.com/dortania/OpenCore-Legacy-Patcher/) (白果网卡)
 + [OpenIntelWireless](https://github.com/OpenIntelWireless/itlwm/) (自带的英特尔网卡)
 
 ### BIOS设置
